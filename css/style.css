@@ -1,0 +1,32 @@
+@font-face{font-family:'Montserrat';src:url(../fonts/montserrat-var.woff) format('woff');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Inter';src:url(../fonts/inter-regular.woff) format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:'Inter';src:url(../fonts/inter-medium.woff) format('woff');font-weight:500;font-display:swap}
+@font-face{font-family:'Inter';src:url(../fonts/inter-semibold.woff) format('woff');font-weight:600;font-display:swap}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:#0A0E13;color:#F4F7FA;font-family:Inter,system-ui,sans-serif}
+img{max-width:100%}
+a{color:#18FFFF}a:hover{color:#84FFFF}
+:focus-visible{outline:2px solid #18FFFF;outline-offset:3px;border-radius:6px}
+
+.pill{background:#18FFFF;color:#04171A;border-radius:10px;padding:0 .22em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.ph{position:relative;border-radius:38px;padding:9px;background:#05080B;border:1px solid rgba(24,255,255,.38);box-shadow:0 0 70px rgba(24,255,255,.17),0 30px 60px rgba(0,0,0,.55)}
+.ph img{display:block;width:100%;height:auto;aspect-ratio:540/1112;border-radius:30px}
+.li{display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.5;color:#D5DCE3}
+.li svg{flex:none;margin-top:2px}
+.card{background:#121921;border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:28px}
+.ico{width:44px;height:44px;border-radius:12px;background:rgba(24,255,255,.1);color:#18FFFF;display:flex;align-items:center;justify-content:center}
+.nav a,.ft a{color:#C9D2DB;text-decoration:none}.nav a:hover,.ft a:hover{color:#18FFFF}
+.nav a.btn,.nav a.btn:hover{color:#04171A}
+.btn{text-decoration:none;transition:filter .15s,transform .15s}.btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
+
+/* Rechtstexte (Impressum, Datenschutz) */
+.legal{max-width:760px;margin:0 auto;padding:64px 24px 96px;font-size:16px;line-height:1.65;color:#D5DCE3}
+.legal h1{font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(32px,4vw,44px);line-height:1.15;color:#F4F7FA;margin:0 0 8px}
+.legal h2{font-family:Montserrat,sans-serif;font-weight:700;font-size:20px;color:#F4F7FA;margin:40px 0 10px}
+.legal address{font-style:normal}
+.legal .muted{color:#98A3AE;margin-top:0}
+.legal ul{padding-left:20px}
+
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
